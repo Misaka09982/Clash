@@ -83,6 +83,7 @@ payload:
    - DOMAIN-SUFFIX,dsh.lightvela.site
    - DOMAIN-SUFFIX,dsh.lightvela.tech
    - DOMAIN-SUFFIX,hidoha.net
+   - DOMAIN-SUFFIX,dsbot.app
    #自域名
    - DOMAIN-SUFFIX,cfkfc.dpdns.org
    - DOMAIN-SUFFIX,dnfkfc.dpdns.org

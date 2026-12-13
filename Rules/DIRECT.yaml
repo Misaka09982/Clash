@@ -84,6 +84,8 @@ payload:
    - DOMAIN-SUFFIX,dsh.lightvela.tech
    - DOMAIN-SUFFIX,hidoha.net
    - DOMAIN-SUFFIX,dsbot.app
+   - DOMAIN,sub.omniai.cc
+   - DOMAIN,openminds.one
    #自域名
    - DOMAIN-SUFFIX,cfkfc.dpdns.org
    - DOMAIN-SUFFIX,dnfkfc.dpdns.org
